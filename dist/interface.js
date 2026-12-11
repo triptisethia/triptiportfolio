@@ -65,7 +65,7 @@
  const dot=document.createElement('div');dot.className='reference-cursor';dot.setAttribute('aria-hidden','true');document.body.append(dot);
  addEventListener('pointermove',e=>{
   if(!fine.matches||e.pointerType==='touch')return;
-  dot.style.opacity='1';dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px';
+  document.documentElement.classList.add('red-cursor-active');dot.style.opacity='1';dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px';
   dot.classList.toggle('is-link',!!e.target.closest('a,button,input,[role="slider"]'));
  },{passive:true});
  document.documentElement.addEventListener('pointerleave',()=>dot.style.opacity='0');

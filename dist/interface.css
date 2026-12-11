@@ -11,3 +11,5 @@ dialog{border:1px solid #d4d1c7;background:var(--paper);color:var(--ink);padding
 @media(max-width:800px){.site-ist{left:12px;bottom:10px;font-size:9px;padding:5px 8px}}
 
 .reference-cursor{position:fixed;z-index:99999;width:7px;height:7px;border-radius:50%;background:#bd4357;pointer-events:none;transform:translate(-50%,-50%);opacity:0;transition:width .16s,height .16s,opacity .15s}.reference-cursor.is-link{width:11px;height:11px}@media(any-pointer:fine){html,body,a,button{cursor:none}}@media(prefers-reduced-motion:reduce){.reference-cursor{transition:none}}
+
+@media(any-pointer:fine){html.red-cursor-active .project-document,html.red-cursor-active .project-document *{cursor:none!important}}
