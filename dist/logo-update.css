@@ -8,3 +8,5 @@ a:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
 
 /* Keep the paper around the uploaded mark fully transparent. */
 .orbit-logo{filter:url("logo-cutout.svg#brown-cutout");mix-blend-mode:normal}
+
+.stamp[href*="work-posture"] .polaroid-paper img,#project-list .project-item[href*="work-posture"] .project-image img{object-fit:contain!important;object-position:center!important;transform:none!important}

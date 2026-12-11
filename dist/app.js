@@ -6,10 +6,11 @@ let projects=[],currentFilter='all',routeName='',spread=false,drawerAnimation=nu
 const groups={interaction:['antisocial','posture','mautam','aqi','thela','buried'],visual:['specimen','remnant','aqi','thela','buried']};
 const placements=[[49,68,-40,2,18,42,-7,22,21],[51,53,-16,3,42,40,3,73,22],[61,49,17,4,66,42,-4,28,53],[94,58,-24,2,31,75,-3,74,55],[76,90,-16,3,78,74,5,46,82]];
 function selectHomeProjects(){
+ const eligible=projects.filter(p=>!['specimen','remnant'].includes(p.id));
  const previous=read('portfolio-home-selection')||[];
  const returning=performance.getEntriesByType('navigation')[0]?.type!=='reload'&&/work-[a-z]+\.html/.test(document.referrer);
- if(returning&&previous.length===5&&previous.every(id=>projects.some(p=>p.id===id)))return previous;
- const pool=projects.map(p=>p.id);
+ if(returning&&previous.length===5&&previous.every(id=>eligible.some(p=>p.id===id)))return previous;
+ const pool=eligible.map(p=>p.id);
  for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
  const selected=pool.slice(0,5);
  if(pool.length>5&&selected.every(id=>previous.includes(id))){selected[4]=pool[5];}

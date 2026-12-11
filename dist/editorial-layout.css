@@ -37,3 +37,5 @@ html[data-project=posture] .project-hero-art>img{object-fit:contain;object-posit
 .project-document .project-section:focus,.project-document #project-content:focus,.project-document .project-hero h1:focus{outline:none}.project-document a:focus:not(:focus-visible),.project-document button:focus:not(:focus-visible){outline:none}
 
 html[data-project='specimen'] .project-hero-art>img{object-fit:contain!important;object-position:center!important;transform:none!important}
+
+html[data-project="mautam"] .project-hero-art>img{object-fit:contain!important;object-position:center!important}
